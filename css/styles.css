@@ -33,28 +33,27 @@ a{color:inherit}
 
 /* ---------- Header ---------- */
 .top{background:rgba(30,26,20,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);color:#f6f1e7;position:sticky;top:0;z-index:60;border-bottom:1px solid rgba(255,255,255,.08)}
-.top-in{display:flex;align-items:center;gap:20px;padding:11px 20px;max-width:1180px;margin:0 auto}
+.top-in{display:flex;align-items:center;gap:14px;padding:9px 20px;max-width:1180px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;cursor:pointer;flex-shrink:0}
 .logo-mark{width:36px;height:36px;border-radius:10px;background:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(242,183,5,.4)}
-.logo-word{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--gold);letter-spacing:.3px;line-height:1}
-.logo-tag{font-size:10px;color:#bfb6a6;letter-spacing:1.6px;text-transform:uppercase;margin-top:2px}
+.logo-word{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--gold);letter-spacing:.3px;line-height:1}
 .nav{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
-.nav a{color:#cfc7b8;text-decoration:none;font-size:13px;font-weight:600;padding:7px 11px;border-radius:9px;white-space:nowrap;position:relative;transition:.15s}
+.nav a{color:#cfc7b8;text-decoration:none;font-size:12.5px;font-weight:600;padding:6px 9px;border-radius:9px;white-space:nowrap;position:relative;transition:.15s}
 .nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
 .nav a.active{color:var(--gold)}
 .nav a.active::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;background:var(--gold);border-radius:2px}
 .top-actions{display:flex;align-items:center;gap:9px;flex-shrink:0}
-.saved-btn{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);color:#f6f1e7;font-size:12.5px;font-weight:600;padding:8px 12px;border-radius:999px;transition:.15s}
+.saved-btn{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);color:#f6f1e7;font-size:12.5px;font-weight:600;padding:7px 11px;border-radius:999px;transition:.15s}
 .saved-btn:hover{background:rgba(255,255,255,.16)}
 .saved-btn b{color:var(--gold)}
-.cur-toggle{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#9a9082;font-size:11.5px;font-weight:800;padding:8px 11px;border-radius:999px;letter-spacing:.4px}
+.cur-toggle{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#9a9082;font-size:11px;font-weight:800;padding:7px 10px;border-radius:999px;letter-spacing:.4px}
 .cur-toggle .on{color:var(--gold)}
 .cur-toggle .sep{opacity:.5;font-weight:400}
 .searchbox{position:relative}
-.searchbox input{width:200px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);color:#fff;padding:9px 14px 9px 34px;border-radius:999px;outline:none;transition:.2s}
+.searchbox input{width:170px;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);color:#fff;padding:8px 13px 8px 32px;border-radius:999px;outline:none;transition:.2s}
 .searchbox input::placeholder{color:#a89e8d}
-.searchbox input:focus{border-color:var(--gold);background:rgba(255,255,255,.13);width:250px}
+.searchbox input:focus{border-color:var(--gold);background:rgba(255,255,255,.13);width:230px}
 .searchbox .sicon{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.7}
 .q-pop{position:absolute;top:calc(100% + 8px);right:0;width:370px;max-height:430px;overflow:auto;background:rgba(30,26,20,.9);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:var(--shadow-lg);display:none;z-index:80}
 .q-pop.open{display:block}
