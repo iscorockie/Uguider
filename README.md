@@ -16,6 +16,25 @@ Uguider is a travel planning web tool for tourists in Uganda.
 ## Founder & Developer
 **Ronald Isiko** — Kampala, Uganda
 
+## Structure
+```
+index.html        markup only
+css/styles.css    all styles (glassmorphism, responsive)
+js/data.js        sites, stays, clubs, events, people, photos
+js/scenes.js      inline SVG scene art (photo fallback)
+js/core.js        state, helpers, storage, favourites, currency, toasts, modal
+js/cards.js       card builders + list renderers
+js/map.js         interactive SVG map of Uganda
+js/hire.js        availability engine, bookings, pro calendar
+js/details.js     detail modals + share links
+js/about.js       About page + join-the-team WhatsApp form
+js/plan.js        trip planner (auto-generating itineraries)
+js/search.js      global search
+js/nav.js         hash routing + deep links
+js/init.js        wiring & boot
+images/           46 optimized real photos
+```
+
 ## Run it
 Open `index.html` in a browser, or serve the folder:
 ```
